@@ -2,14 +2,14 @@
 
 Hands-on cloud computing practicals completed on Microsoft Azure, covering web hosting, storage, workflow automation, data recovery and security.
 
-**Name:** Anshu
+**Name:** Anshu  
 **Programme:** BBA and MBA Integrated
 
 ## Full Report
 
 All five task reports are combined, in order, in one document:
 
-📄 [Azure_Tasks_1_to_5_Combined_Report.docx](Azure_Tasks_1_to_5_Combined_Report.docx)
+📄 [Anshu 2502520026 Task 1 to 5.docx](Anshu%202502520026%20Task%201%20to%205.docx)
 
 Each task in the report includes an introduction, objectives, tools used, step-by-step implementation and screenshots.
 
@@ -62,5 +62,5 @@ Each task in the report includes an introduction, objectives, tools used, step-b
 ```
 .
 ├── README.md
-└── Azure_Tasks_1_to_5_Combined_Report.docx
-```# azure-cloud-practicals
+└── Anshu 2502520026 Task 1 to 5.docx
+```
